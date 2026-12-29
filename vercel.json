@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://vipx-com.blogspot.com/",
+      "permanent": true
+    }
+  ]
+}
