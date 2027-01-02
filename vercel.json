@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://vipx-com.blogspot.com/",
+      "destination": "https://cdn.linkbuzz.online/vipx/?utm_source=parves&utm_medium=perves",
       "permanent": true
     }
   ]
